@@ -1,0 +1,376 @@
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playwrite+ES:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        #topim{
+            width: 470px;
+            position: relative;
+            top: 30px;
+        }
+        .head{
+            display: flex;
+            justify-content: center;
+            
+        }
+        #box{
+            height:400px;
+            width: 90%;
+            background-color:#EDF4FE;
+            position: relative;
+            top: 60px;
+            display: flex;
+            flex-flow: wrap;
+
+     }
+     .main{
+        display: flex;
+        justify-content: center;
+        position: relative;
+        top: 20px;
+
+     }
+     .im2{
+        width: 580px;
+        position: relative;
+        top: 5000px;
+     }
+     .relax{
+
+        width: 100%;
+        height: 400px;
+
+     }
+
+     .well{
+        position: relative;
+        left: 113px;
+        top: 90px;
+        color: #1A5981;
+        font-weight: 10;
+        
+     }
+     .rr{
+        position: relative;
+        top: 100px;
+        left: 65px;
+        font-size: 50px;
+        font-weight: 2;
+
+     }
+     .rr1{
+        position: relative;
+        top:100px;
+        left: 25px;
+        font-size: 45px;
+        font-weight: 2;
+     }
+     .discover{
+          position: relative;
+        top:130px;
+        left: 35px;
+
+        font-weight: 2;
+        opacity: 0.7;
+
+
+
+     }
+     .dis{
+         position: relative;
+        top:130px;
+        left: 85px;
+
+        font-weight: 2;
+        opacity: 0.7;
+     }
+     #all{
+        position: relative;
+        left: 10px;
+     }
+     .well2{
+         position: relative;
+        left: 65px;
+        top: 150px;
+        color: #1A5981;
+        font-weight: 10;
+        
+
+     }
+     .lap{
+        width: 530px;
+        position: relative;
+        top: 180px;
+        left: 65px;
+     }
+     .ex{
+         position: relative;
+         left: 340px;
+         top: 230px;
+    
+        color: #090909;
+        font-weight: 15;
+        
+     }
+     .hey{
+        display: flex;
+        flex-flow: wrap;
+     }
+     .dis2{
+         position: relative;
+        top:250px;
+        left: 120px;
+        width: 590px;
+
+        font-weight: 8;
+        opacity: 0.7;
+        font-size:5 ;
+
+     }
+      .dis3{
+         position: relative;
+        top:250px;
+        left: 110px;
+        width: 680px;
+
+        font-weight: 8;
+        opacity: 0.7;
+        font-size:5 ;
+
+     }
+       .dis4{
+         position: relative;
+        top:250px;
+        left: 140px;
+        width: 680px;
+
+        font-weight: 8;
+        opacity: 0.7;
+        font-size:5 ;
+
+     }
+       .dis5{
+         position: relative;
+        top:250px;
+        left: 250px;
+        width: 680px;
+
+        font-weight: 8;
+        opacity: 0.7;
+        font-size:5 ;
+
+     }
+     .u{
+        position: relative;
+        left: 40px;
+
+
+
+     }
+     .hey2{
+        display: flex;
+        flex-flow: wrap;
+        position: relative;
+        right:50px;
+        top: 40px;
+    
+    
+    }
+    .u2{ position: relative;
+    
+
+     
+    }
+     .hey3{
+        display: flex;
+        flex-flow: wrap;
+        position: relative;
+        left:1px;
+        top: 80px;
+    
+    
+    }
+    .bd{
+        position: relative;
+        top: 400px;
+        left: 100px;
+        height: 600px;
+        width: 350px;
+        background-color:#EDF4FE;
+        margin: 20px;
+    }
+    .iam{
+        width: 350px;
+
+
+    }
+    .futu{
+        position: absolutex;
+
+    }
+      .dis6{
+        position: relative;
+        top:70px;
+        left: 40px;
+        width: 680px;
+
+        font-weight: 8;
+        opacity: 0.7;
+        font-size:5 ;
+
+      }
+      .our{
+        position: relative;
+        left: 115px;
+        top: 30px;
+
+
+
+
+      }
+      .wantflex{
+        display: flex;
+        position: relative;
+        right: 55px;
+      }
+      .well3{
+         position: relative;
+        left: 100px;
+        top: 10000px;
+        color: #1A5981;
+        font-weight: 10;}
+        .well4{
+         position: relative;
+        left: 65px;
+        font-size:17px;
+
+        letter-spacing: 0.15em;
+        top: 400px;
+        font-family: "Martel Sans", sans-serif;
+        color: #1A5981;
+        font-weight: 10;}
+
+        .well5{
+         position: relative;
+        left: 65px;
+    
+        font-size:20px;
+        
+
+        letter-spacing: 0.15em;
+        top: 420px;
+        /* font-family: "Martel Sans", sans-serif; */
+        font-weight: 10;}
+
+        .put{
+            /* border: none; */
+            position: relative;
+            top: 420px;
+            left: 65px;
+        }
+        .form-group {
+  margin-bottom: 25px;
+  width: 100%;
+}
+
+label {
+  font-size: 16px;
+  color: #333;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.input-box,
+.textarea-box {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.input-box:focus,
+.textarea-box:focus {
+  border-color: #2684ff;
+}
+
+.textarea-box {
+  height: 150px;
+  resize: vertical;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.attach {
+  color: #005a9e;
+  font-size: 15px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.attach:hover {
+  text-decoration: underline;
+}
+
+.attachment-count {
+  float: right;
+  color: #555;
+  font-size: 14px;
+}
+
+@media screen and (max-width:430px){
+
+   
+   #topim{
+      
+       width: 800px;
+       position: relative;
+       left: 380px;
+       border-radius: 30px;;
+       /* box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px; */
+
+
+   }
+    .relax{
+        width:950px;
+        position: relative;
+        left: 110px;
+         border-radius: 30px;;
+       box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+        
+      
+
+     }
+     #all{
+      position: relative;
+      top: 100x;
+
+     }
+     
+
+     
+
+
+
+
+    
+}
+
+/* @media (min-width: 601px) and (max-width: 900px) {
+  .container {
+    background: lightgreen;
+    font-size: 16px;
+  }
+}
+ */
+
